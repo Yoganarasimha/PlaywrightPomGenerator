@@ -1,0 +1,188 @@
+{"level":"info","message":"Starting web scraping process","service":"web-scraper","timestamp":"2025-12-29 10:06:47"}
+{"level":"info","message":"Initializing browser for interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:06:47","url":"https://www.amazon.in"}
+{"headless":false,"level":"info","message":"Initializing browser","service":"web-scraper","timestamp":"2025-12-29 10:06:47"}
+{"error":"browserType.launch: Executable doesn't exist at C:\\Users\\yogashankar_p\\AppData\\Local\\ms-playwright\\chromium-1200\\chrome-win64\\chrome.exe\n╔═════════════════════════════════════════════════════════════════════════╗\n║ Looks like Playwright Test or Playwright was just installed or updated. ║\n║ Please run the following command to download new browsers:              ║\n║                                                                         ║\n║     npx playwright install                                              ║\n║                                                                         ║\n║ <3 Playwright Team                                                      ║\n╚═════════════════════════════════════════════════════════════════════════╝","level":"error","message":"Error in scraping process","service":"web-scraper","stack":"browserType.launch: Executable doesn't exist at C:\\Users\\yogashankar_p\\AppData\\Local\\ms-playwright\\chromium-1200\\chrome-win64\\chrome.exe\n╔═════════════════════════════════════════════════════════════════════════╗\n║ Looks like Playwright Test or Playwright was just installed or updated. ║\n║ Please run the following command to download new browsers:              ║\n║                                                                         ║\n║     npx playwright install                                              ║\n║                                                                         ║\n║ <3 Playwright Team                                                      ║\n╚═════════════════════════════════════════════════════════════════════════╝\n    at WebScraperOrchestrator.initializeBrowser (C:\\Users\\yogashankar_p\\nodeUtils\\playwrightPomScraper\\dist\\main\\webScraperOrchestrator.js:170:39)\n    at WebScraperOrchestrator.initializeAndNavigate (C:\\Users\\yogashankar_p\\nodeUtils\\playwrightPomScraper\\dist\\main\\webScraperOrchestrator.js:72:20)\n    at main (C:\\Users\\yogashankar_p\\nodeUtils\\playwrightPomScraper\\dist\\index.js:91:23)","timestamp":"2025-12-29 10:06:47"}
+{"level":"info","message":"Starting web scraping process","service":"web-scraper","timestamp":"2025-12-29 10:08:13"}
+{"level":"info","message":"Initializing browser for interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:08:13","url":"https://www.amazon.in"}
+{"headless":false,"level":"info","message":"Initializing browser","service":"web-scraper","timestamp":"2025-12-29 10:08:13"}
+{"level":"info","message":"Browser initialized successfully","service":"web-scraper","timestamp":"2025-12-29 10:08:14"}
+{"level":"info","message":"Navigating to page in interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:08:14","url":"https://www.amazon.in"}
+{"error":"page.goto: Timeout 90000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.amazon.in/\", waiting until \"networkidle\"\u001b[22m\n","level":"error","message":"Error in scraping process","service":"web-scraper","stack":"page.goto: Timeout 90000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.amazon.in/\", waiting until \"networkidle\"\u001b[22m\n\n    at WebScraperOrchestrator.navigateToPageInteractive (C:\\Users\\yogashankar_p\\nodeUtils\\playwrightPomScraper\\dist\\main\\webScraperOrchestrator.js:234:25)\n    at WebScraperOrchestrator.initializeAndNavigate (C:\\Users\\yogashankar_p\\nodeUtils\\playwrightPomScraper\\dist\\main\\webScraperOrchestrator.js:73:20)\n    at async main (C:\\Users\\yogashankar_p\\nodeUtils\\playwrightPomScraper\\dist\\index.js:91:9)","timestamp":"2025-12-29 10:09:44"}
+{"level":"info","message":"Starting web scraping process","service":"web-scraper","timestamp":"2025-12-29 10:10:52"}
+{"level":"info","message":"Initializing browser for interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:10:52","url":"https://www.flipkart.com"}
+{"headless":false,"level":"info","message":"Initializing browser","service":"web-scraper","timestamp":"2025-12-29 10:10:52"}
+{"level":"info","message":"Browser initialized successfully","service":"web-scraper","timestamp":"2025-12-29 10:10:53"}
+{"level":"info","message":"Navigating to page in interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:10:53","url":"https://www.flipkart.com"}
+{"level":"info","message":"Page navigation completed - ready for interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:10:58"}
+{"level":"info","message":"Starting interactive element selection","service":"web-scraper","timestamp":"2025-12-29 10:10:58"}
+{"level":"info","message":"Starting interactive element selection mode","service":"web-scraper","timestamp":"2025-12-29 10:10:58"}
+{"level":"info","message":"Overlay UI injected successfully","service":"web-scraper","timestamp":"2025-12-29 10:10:59"}
+{"level":"info","message":"Starting web scraping process","service":"web-scraper","timestamp":"2025-12-29 10:14:25"}
+{"level":"info","message":"Initializing browser for interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:14:25","url":"https://www.flipkart.com"}
+{"headless":false,"level":"info","message":"Initializing browser","service":"web-scraper","timestamp":"2025-12-29 10:14:25"}
+{"level":"info","message":"Browser initialized successfully","service":"web-scraper","timestamp":"2025-12-29 10:14:26"}
+{"level":"info","message":"Navigating to page in interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:14:26","url":"https://www.flipkart.com"}
+{"level":"info","message":"Page navigation completed - ready for interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:14:31"}
+{"level":"info","message":"Starting interactive element selection","service":"web-scraper","timestamp":"2025-12-29 10:14:31"}
+{"level":"info","message":"Starting interactive element selection mode","service":"web-scraper","timestamp":"2025-12-29 10:14:31"}
+{"level":"info","message":"Overlay UI injected successfully","service":"web-scraper","timestamp":"2025-12-29 10:14:32"}
+{"error":"page.evaluate: Target page, context or browser has been closed","level":"error","message":"Error checking scraper state:","service":"web-scraper","stack":"page.evaluate: Target page, context or browser has been closed\n    at Timeout._onTimeout (C:\\Users\\yogashankar_p\\nodeUtils\\playwrightPomScraper\\dist\\helpers\\interactiveScraperService.js:740:51)","timestamp":"2025-12-29 10:15:35"}
+{"level":"info","message":"Starting web scraping process","service":"web-scraper","timestamp":"2025-12-29 10:18:45"}
+{"level":"info","message":"Initializing browser for interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:18:45","url":"https://www.flipkart.com"}
+{"headless":false,"level":"info","message":"Initializing browser","service":"web-scraper","timestamp":"2025-12-29 10:18:45"}
+{"level":"info","message":"Browser initialized successfully","service":"web-scraper","timestamp":"2025-12-29 10:18:46"}
+{"level":"info","message":"Navigating to page in interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:18:46","url":"https://www.flipkart.com"}
+{"level":"info","message":"Page navigation completed - ready for interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:18:51"}
+{"level":"info","message":"Starting interactive element selection","service":"web-scraper","timestamp":"2025-12-29 10:18:51"}
+{"level":"info","message":"Starting interactive element selection mode","service":"web-scraper","timestamp":"2025-12-29 10:18:51"}
+{"level":"info","message":"Overlay UI injected successfully","service":"web-scraper","timestamp":"2025-12-29 10:18:52"}
+{"level":"info","message":"Starting web scraping process","service":"web-scraper","timestamp":"2025-12-29 10:25:59"}
+{"level":"info","message":"Initializing browser for interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:25:59","url":"https://www.google.com"}
+{"headless":false,"level":"info","message":"Initializing browser","service":"web-scraper","timestamp":"2025-12-29 10:25:59"}
+{"level":"info","message":"Browser initialized successfully","service":"web-scraper","timestamp":"2025-12-29 10:26:00"}
+{"level":"info","message":"Navigating to page in interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:26:00","url":"https://www.google.com"}
+{"level":"info","message":"Page navigation completed - ready for interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:26:05"}
+{"level":"info","message":"Starting interactive element selection","service":"web-scraper","timestamp":"2025-12-29 10:26:05"}
+{"level":"info","message":"Starting interactive element selection mode","service":"web-scraper","timestamp":"2025-12-29 10:26:05"}
+{"level":"info","message":"Browser [log]: [Scraper] Overlay HTML injected to DOM. Overlay ID: scraper-overlay","service":"web-scraper","timestamp":"2025-12-29 10:26:06"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button: JSHandle@node","service":"web-scraper","timestamp":"2025-12-29 10:26:06"}
+{"level":"info","message":"Browser [log]: [Scraper] Toolbar: JSHandle@node","service":"web-scraper","timestamp":"2025-12-29 10:26:06"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button visibility: block pointerEvents: all","service":"web-scraper","timestamp":"2025-12-29 10:26:06"}
+{"level":"info","message":"Browser [log]: [Scraper] Toolbar visibility: none","service":"web-scraper","timestamp":"2025-12-29 10:26:06"}
+{"level":"info","message":"Browser [log]: [Scraper] Scraper state initialized, isPaused=true","service":"web-scraper","timestamp":"2025-12-29 10:26:06"}
+{"level":"info","message":"Overlay UI injected successfully","service":"web-scraper","timestamp":"2025-12-29 10:26:06"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button computed styles - display: block visibility: visible opacity: 1 zIndex: 1000000","service":"web-scraper","timestamp":"2025-12-29 10:26:06"}
+{"level":"info","message":"Browser [log]: [Scraper] Overlay computed styles - display: block visibility: visible opacity: 1 zIndex: 999999","service":"web-scraper","timestamp":"2025-12-29 10:26:06"}
+{"level":"info","message":"Screenshot captured after overlay injection: overlay-debug-2025-12-29T04-56-06-467Z.png","service":"web-scraper","timestamp":"2025-12-29 10:26:06"}
+{"error":"page.evaluate: Target page, context or browser has been closed","level":"error","message":"Error checking scraper state:","service":"web-scraper","stack":"page.evaluate: Target page, context or browser has been closed\n    at Timeout._onTimeout (C:\\Users\\yogashankar_p\\nodeUtils\\playwrightPomScraper\\dist\\helpers\\interactiveScraperService.js:774:51)","timestamp":"2025-12-29 10:33:00"}
+{"level":"info","message":"Starting web scraping process","service":"web-scraper","timestamp":"2025-12-29 10:34:47"}
+{"level":"info","message":"Initializing browser for interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:34:47","url":"https://www.google.com"}
+{"headless":false,"level":"info","message":"Initializing browser","service":"web-scraper","timestamp":"2025-12-29 10:34:47"}
+{"level":"info","message":"Browser initialized successfully","service":"web-scraper","timestamp":"2025-12-29 10:34:48"}
+{"level":"info","message":"Navigating to page in interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:34:48","url":"https://www.google.com"}
+{"level":"info","message":"Page navigation completed - ready for interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:34:53"}
+{"level":"info","message":"Starting interactive element selection","service":"web-scraper","timestamp":"2025-12-29 10:34:53"}
+{"level":"info","message":"Starting interactive element selection mode","service":"web-scraper","timestamp":"2025-12-29 10:34:53"}
+{"level":"info","message":"Browser [log]: [Scraper] Overlay HTML injected to DOM. Overlay ID: scraper-overlay","service":"web-scraper","timestamp":"2025-12-29 10:34:53"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button: JSHandle@node","service":"web-scraper","timestamp":"2025-12-29 10:34:53"}
+{"level":"info","message":"Browser [log]: [Scraper] Toolbar: JSHandle@node","service":"web-scraper","timestamp":"2025-12-29 10:34:53"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button visibility: block pointerEvents: all","service":"web-scraper","timestamp":"2025-12-29 10:34:53"}
+{"level":"info","message":"Browser [log]: [Scraper] Toolbar visibility: none","service":"web-scraper","timestamp":"2025-12-29 10:34:53"}
+{"level":"info","message":"Browser [log]: [Scraper] Scraper state initialized, isPaused=true","service":"web-scraper","timestamp":"2025-12-29 10:34:53"}
+{"level":"info","message":"Overlay UI injected successfully","service":"web-scraper","timestamp":"2025-12-29 10:34:53"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button computed styles - display: block visibility: visible opacity: 1 zIndex: 1000000","service":"web-scraper","timestamp":"2025-12-29 10:34:54"}
+{"level":"info","message":"Browser [log]: [Scraper] Overlay computed styles - display: block visibility: visible opacity: 1 zIndex: 999999","service":"web-scraper","timestamp":"2025-12-29 10:34:54"}
+{"level":"info","message":"Screenshot captured after overlay injection: overlay-debug-2025-12-29T05-04-53-935Z.png","service":"web-scraper","timestamp":"2025-12-29 10:34:54"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button clicked, showing toolbar","service":"web-scraper","timestamp":"2025-12-29 10:35:03"}
+{"level":"info","message":"Browser [log]: [Scraper] Toolbar display set to flex","service":"web-scraper","timestamp":"2025-12-29 10:35:03"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button hidden","service":"web-scraper","timestamp":"2025-12-29 10:35:03"}
+{"level":"info","message":"Extracting selected elements from page","service":"web-scraper","timestamp":"2025-12-29 10:36:23"}
+{"error":"data.className.split is not a function","level":"error","message":"Error checking scraper state:","service":"web-scraper","stack":"TypeError: data.className.split is not a function\n    at file:///C:/Users/yogashankar_p/nodeUtils/playwrightPomScraper/dist/helpers/interactiveScraperService.js:864:102\n    at Array.map (<anonymous>)\n    at InteractiveScraperService.extractSelectedElements (file:///C:/Users/yogashankar_p/nodeUtils/playwrightPomScraper/dist/helpers/interactiveScraperService.js:847:46)\n    at async Timeout.<anonymous> (file:///C:/Users/yogashankar_p/nodeUtils/playwrightPomScraper/dist/helpers/interactiveScraperService.js:785:42)","timestamp":"2025-12-29 10:36:23"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button clicked, showing toolbar","service":"web-scraper","timestamp":"2025-12-29 10:36:28"}
+{"level":"info","message":"Browser [log]: [Scraper] Toolbar display set to flex","service":"web-scraper","timestamp":"2025-12-29 10:36:28"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button hidden","service":"web-scraper","timestamp":"2025-12-29 10:36:28"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button clicked, showing toolbar","service":"web-scraper","timestamp":"2025-12-29 10:37:06"}
+{"level":"info","message":"Browser [log]: [Scraper] Toolbar display set to flex","service":"web-scraper","timestamp":"2025-12-29 10:37:06"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button hidden","service":"web-scraper","timestamp":"2025-12-29 10:37:06"}
+{"level":"info","message":"Starting web scraping process","service":"web-scraper","timestamp":"2025-12-29 10:40:48"}
+{"level":"info","message":"Initializing browser for interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:40:48","url":"https://www.google.com"}
+{"headless":false,"level":"info","message":"Initializing browser","service":"web-scraper","timestamp":"2025-12-29 10:40:48"}
+{"level":"info","message":"Browser initialized successfully","service":"web-scraper","timestamp":"2025-12-29 10:40:49"}
+{"level":"info","message":"Navigating to page in interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:40:49","url":"https://www.google.com"}
+{"level":"info","message":"Page navigation completed - ready for interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:40:55"}
+{"level":"info","message":"Starting interactive element selection","service":"web-scraper","timestamp":"2025-12-29 10:40:55"}
+{"level":"info","message":"Starting interactive element selection mode","service":"web-scraper","timestamp":"2025-12-29 10:40:55"}
+{"level":"info","message":"Browser [log]: [Scraper] Overlay HTML injected to DOM. Overlay ID: scraper-overlay","service":"web-scraper","timestamp":"2025-12-29 10:40:56"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button: JSHandle@node","service":"web-scraper","timestamp":"2025-12-29 10:40:56"}
+{"level":"info","message":"Browser [log]: [Scraper] Toolbar: JSHandle@node","service":"web-scraper","timestamp":"2025-12-29 10:40:56"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button visibility: block pointerEvents: all","service":"web-scraper","timestamp":"2025-12-29 10:40:56"}
+{"level":"info","message":"Browser [log]: [Scraper] Toolbar visibility: none","service":"web-scraper","timestamp":"2025-12-29 10:40:56"}
+{"level":"info","message":"Browser [log]: [Scraper] Scraper state initialized, isPaused=true","service":"web-scraper","timestamp":"2025-12-29 10:40:56"}
+{"level":"info","message":"Overlay UI injected successfully","service":"web-scraper","timestamp":"2025-12-29 10:40:56"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button computed styles - display: block visibility: visible opacity: 1 zIndex: 1000000","service":"web-scraper","timestamp":"2025-12-29 10:40:56"}
+{"level":"info","message":"Browser [log]: [Scraper] Overlay computed styles - display: block visibility: visible opacity: 1 zIndex: 999999","service":"web-scraper","timestamp":"2025-12-29 10:40:56"}
+{"level":"info","message":"Screenshot captured after overlay injection: overlay-debug-2025-12-29T05-10-56-323Z.png","service":"web-scraper","timestamp":"2025-12-29 10:40:56"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button clicked, showing toolbar","service":"web-scraper","timestamp":"2025-12-29 10:40:58"}
+{"level":"info","message":"Browser [log]: [Scraper] Toolbar display set to flex","service":"web-scraper","timestamp":"2025-12-29 10:40:58"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button hidden","service":"web-scraper","timestamp":"2025-12-29 10:40:58"}
+{"level":"info","message":"Interactive mode completed with 0 elements selected","service":"web-scraper","timestamp":"2025-12-29 10:41:32"}
+{"level":"info","message":"No elements selected, returning empty model","service":"web-scraper","timestamp":"2025-12-29 10:41:32"}
+{"level":"info","message":"Browser closed","service":"web-scraper","timestamp":"2025-12-29 10:41:33"}
+{"level":"info","message":"Starting web scraping process","service":"web-scraper","timestamp":"2025-12-29 10:44:35"}
+{"level":"info","message":"Initializing browser for interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:44:35","url":"https://www.flipkart.com"}
+{"headless":false,"level":"info","message":"Initializing browser","service":"web-scraper","timestamp":"2025-12-29 10:44:35"}
+{"level":"info","message":"Browser initialized successfully","service":"web-scraper","timestamp":"2025-12-29 10:44:36"}
+{"level":"info","message":"Navigating to page in interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:44:36","url":"https://www.flipkart.com"}
+{"level":"info","message":"Browser [warning]: Warning: Component with name Placeholderis not available. Returning a fallback View","service":"web-scraper","timestamp":"2025-12-29 10:44:38"}
+{"level":"info","message":"Browser [warning]: Warning: Component with name RNShimmeringViewis not available. Returning a fallback View","service":"web-scraper","timestamp":"2025-12-29 10:44:38"}
+{"level":"info","message":"Browser [warning]: Warning: Component with name GifViewis not available. Returning a fallback View","service":"web-scraper","timestamp":"2025-12-29 10:44:38"}
+{"level":"info","message":"Browser [warning]: Warning: Component with name LiveVideoViewis not available. Returning a fallback View","service":"web-scraper","timestamp":"2025-12-29 10:44:38"}
+{"level":"info","message":"Browser [warning]: setNativeProps is deprecated. Please update props using React state instead.","service":"web-scraper","timestamp":"2025-12-29 10:44:38"}
+{"level":"info","message":"Browser [error]: Failed to load resource: the server responded with a status of 406 ()","service":"web-scraper","timestamp":"2025-12-29 10:44:38"}
+{"level":"info","message":"Browser [error]: Failed to load resource: the server responded with a status of 406 ()","service":"web-scraper","timestamp":"2025-12-29 10:44:38"}
+{"level":"info","message":"Browser [error]: Access to fetch at 'https://static-assets-web.flixcart.com/www/linchpin/batman-returns/codes.json' from origin 'https://www.flipkart.com' has been blocked by CORS policy: Request header field x-user-agent is not allowed by Access-Control-Allow-Headers in preflight response.","service":"web-scraper","timestamp":"2025-12-29 10:44:38"}
+{"level":"info","message":"Browser [error]: Failed to load resource: net::ERR_FAILED","service":"web-scraper","timestamp":"2025-12-29 10:44:38"}
+{"level":"info","message":"Page navigation completed - ready for interactive mode","service":"web-scraper","timestamp":"2025-12-29 10:44:41"}
+{"level":"info","message":"Starting interactive element selection","service":"web-scraper","timestamp":"2025-12-29 10:44:41"}
+{"level":"info","message":"Starting interactive element selection mode","service":"web-scraper","timestamp":"2025-12-29 10:44:41"}
+{"level":"info","message":"Browser [log]: [Scraper] Overlay HTML injected to DOM. Overlay ID: scraper-overlay","service":"web-scraper","timestamp":"2025-12-29 10:44:42"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button: JSHandle@node","service":"web-scraper","timestamp":"2025-12-29 10:44:42"}
+{"level":"info","message":"Browser [log]: [Scraper] Toolbar: JSHandle@node","service":"web-scraper","timestamp":"2025-12-29 10:44:42"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button visibility: block pointerEvents: all","service":"web-scraper","timestamp":"2025-12-29 10:44:42"}
+{"level":"info","message":"Browser [log]: [Scraper] Toolbar visibility: none","service":"web-scraper","timestamp":"2025-12-29 10:44:42"}
+{"level":"info","message":"Browser [log]: [Scraper] Scraper state initialized, isPaused=true","service":"web-scraper","timestamp":"2025-12-29 10:44:42"}
+{"level":"info","message":"Overlay UI injected successfully","service":"web-scraper","timestamp":"2025-12-29 10:44:42"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button computed styles - display: block visibility: visible opacity: 1 zIndex: 1000000","service":"web-scraper","timestamp":"2025-12-29 10:44:42"}
+{"level":"info","message":"Browser [log]: [Scraper] Overlay computed styles - display: block visibility: visible opacity: 1 zIndex: 999999","service":"web-scraper","timestamp":"2025-12-29 10:44:42"}
+{"level":"info","message":"Screenshot captured after overlay injection: overlay-debug-2025-12-29T05-14-42-311Z.png","service":"web-scraper","timestamp":"2025-12-29 10:44:42"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button clicked, showing toolbar","service":"web-scraper","timestamp":"2025-12-29 10:44:44"}
+{"level":"info","message":"Browser [log]: [Scraper] Toolbar display set to flex","service":"web-scraper","timestamp":"2025-12-29 10:44:44"}
+{"level":"info","message":"Browser [log]: [Scraper] Resume button hidden","service":"web-scraper","timestamp":"2025-12-29 10:44:44"}
+{"level":"info","message":"Extracting selected elements from page","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"Raw element data received: 7 elements to process","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 0] Successfully created: tagName=img, customName=(none)","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 1] Successfully created: tagName=img, customName=(none)","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 2] Successfully created: tagName=button, customName=(none)","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 3] Successfully created: tagName=a, customName=(none)","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 4] Successfully created: tagName=a, customName=(none)","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 5] Successfully created: tagName=span, customName=(none)","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 6] Successfully created: tagName=div, customName=(none)","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"Extracted 7 selected elements (0 skipped due to errors)","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"Interactive mode completed with 7 elements selected","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"User selected 7 elements","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"Analyzing elements and generating locators","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"Starting locator generation for 7 elements","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 0] Processing: tagName=img, id=(none)","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"id":"","level":"warn","message":"No unique locator found for element, using CSS fallback","service":"web-scraper","tagName":"img","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 0] Locator generated: strategy=css, confidence=40","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 0] Successfully added to page object: name=imgbrlb","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 1] Processing: tagName=img, id=(none)","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"id":"","level":"warn","message":"No unique locator found for element, using CSS fallback","service":"web-scraper","tagName":"img","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 1] Locator generated: strategy=css, confidence=40","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 1] Successfully added to page object: name=imgplo3","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 2] Processing: tagName=button, id=(none)","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 2] Locator generated: strategy=label, confidence=85","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 2] Successfully added to page object: name=previousSlide","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 3] Processing: tagName=a, id=(none)","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"id":"","level":"warn","message":"No unique locator found for element, using CSS fallback","service":"web-scraper","tagName":"a","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 3] Locator generated: strategy=css, confidence=40","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 3] Successfully added to page object: name=bluetoothHeadphones","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 4] Processing: tagName=a, id=(none)","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"id":"","level":"warn","message":"No unique locator found for element, using CSS fallback","service":"web-scraper","tagName":"a","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 4] Locator generated: strategy=css, confidence=40","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 4] Successfully added to page object: name=kitchenDining","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 5] Processing: tagName=span, id=(none)","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 5] Locator generated: strategy=text, confidence=75","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 5] Successfully added to page object: name=grocery","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 6] Processing: tagName=div, id=(none)","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"id":"","level":"warn","message":"No unique locator found for element, using CSS fallback","service":"web-scraper","tagName":"div","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 6] Locator generated: strategy=css, confidence=40","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"[Element 6] Successfully added to page object: name=divu1yz","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"Locator generation complete: 7 elements added (0 skipped)","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"Generated 7 page object elements","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"Generating TypeScript page object for k","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"Generated TypeScript page object","path":"C:\\Users\\yogashankar_p\\nodeUtils\\playwrightPomScraper\\pages\\k\\k.page.ts","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"Generated JSON model","path":"C:\\Users\\yogashankar_p\\nodeUtils\\playwrightPomScraper\\pages\\k\\k.json","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"Generated Markdown report","path":"C:\\Users\\yogashankar_p\\nodeUtils\\playwrightPomScraper\\pages\\k\\k.md","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"Interactive scraping completed successfully","service":"web-scraper","timestamp":"2025-12-29 10:45:57"}
+{"level":"info","message":"Browser closed","service":"web-scraper","timestamp":"2025-12-29 10:45:58"}

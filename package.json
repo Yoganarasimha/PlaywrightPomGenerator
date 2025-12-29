@@ -1,0 +1,86 @@
+{
+  "name": "playwrightpomscraper",
+  "version": "1.0.0",
+  "description": "Interactive web scraper that generates Playwright page objects with optimized locators and semantic selectors",
+  "type": "module",
+  "main": "dist/lib/index.js",
+  "types": "dist/lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/lib/index.d.ts",
+      "import": "./dist/lib/index.js"
+    },
+    "./orchestrator": {
+      "types": "./dist/main/webScraperOrchestrator.d.ts",
+      "import": "./dist/main/webScraperOrchestrator.js"
+    },
+    "./types": {
+      "types": "./dist/utils/types.d.ts",
+      "import": "./dist/utils/types.js"
+    }
+  },
+  "bin": {
+    "playwright-pom": "./dist/cli.js"
+  },
+  "files": [
+    "dist/lib",
+    "dist/main",
+    "dist/helpers",
+    "dist/utils",
+    "dist/cli.js",
+    "dist/cli.d.ts",
+    "dist/cli.js.map",
+    "dist/cli.d.ts.map",
+    "README.md",
+    "LICENSE",
+    "examples"
+  ],
+  "scripts": {
+  "build": "tsc -p tsconfig.json",
+  "start": "npm run build && node ./dist/cli.js",
+    "dev": "tsc --watch",
+    "clean": "rimraf dist",
+    "prepublishOnly": "npm run clean && npm run build",
+  "scrape": "npm run build && node ./dist/cli.js",
+  "postinstall": "npx playwright install",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "playwright",
+    "web-scraper",
+    "page-object-model",
+    "page-object-pattern",
+    "automation",
+    "testing",
+    "locators",
+    "interactive",
+    "code-generation",
+    "selenium",
+    "e2e-testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/playwright-page-object-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/playwright-page-object-generator/issues"
+  },
+  "homepage": "https://github.com/yourusername/playwright-page-object-generator#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "peerDependencies": {
+    "playwright": "^1.40.0"
+  },
+  "dependencies": {
+    "@types/node": "^25.0.3",
+    "playwright": "^1.57.0",
+    "typescript": "^5.9.3",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "rimraf": "^5.0.0"
+  }
+}
